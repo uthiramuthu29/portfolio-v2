@@ -36,7 +36,7 @@ export default function WorkCard({
 
   return (
     <>
-      <div className="grid grid-flow-col bg-[#F6F6F6] dark:bg-[#181818] border-[#EBEBEB] dark:border-[#383737] rounded-4xl mb-8 ">
+      <div className="grid grid-flow-col bg-[#F6F6F6] dark:bg-[#181818] border-[#EBEBEB] dark:border-[#383737] rounded-4xl mb-8 transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:scale-[1.01] ">
         <div className="left py-8 px-6 lg:py-15 lg:pl-15 flex flex-col">
           {projectLogo && (
             <Image
@@ -58,6 +58,7 @@ export default function WorkCard({
             className="text-[18px] text-[#181818] dark:text-white font-medium flex items-center gap-3 lg:mt-auto"
             href={href}
             target="_blank"
+            rel="noopener noreferrer"
           >
             {linktext}{" "}
             <Image

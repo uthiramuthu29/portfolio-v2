@@ -34,7 +34,7 @@ export default function Navbar() {
 
   return (
     <div className="header">
-      <nav className="fixed w-full max-w-5xl lg:flex hidden justify-between rounded-xl px-4 pt-4 mt-7 bg-[rgba(255,255,255,0.25)] dark:bg-[rgba(24,24,29,0.3)] border border-[rgba(255,255,255,0.25)] dark:border-[rgba(94,94,94,0.38)]">
+      <nav className="fixed w-full max-w-5xl lg:flex hidden justify-between rounded-xl z-99999 px-4 pt-4 mt-7 bg-[rgba(255,255,255,0.25)] dark:bg-[rgba(24,24,29,0.3)] border border-[rgba(255,255,255,0.25)] dark:border-[rgba(94,94,94,0.38)]">
         <div className="main-nav flex gap-10">
           <div className="logo">
             <Link href="/">
@@ -103,7 +103,7 @@ export default function Navbar() {
       <div className="logo bg-[rgba(255,255,255,0.1)] fixed w-auto left-4 right-4 py-2.5 rounded-xl mt-8 block lg:hidden">
         <Link href="/">
               <Image width={46} height={46}
-                className="w-full mx-auto"
+                className="max-w-full mx-auto"
                 src={theme === "dark" ? logoDark : logoLight}
                 alt="Logo"
               />

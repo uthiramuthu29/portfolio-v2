@@ -12,11 +12,6 @@ export default async function BookShelf() {
         {bookSections.map((section) => (
           <BookSection key={section._id} title={section.title} books={section.books ?? []} />
         ))}
-        {/* <BookSection title="Harry Potter" books={harryPotterBookData} />
-        <BookSection title="Ponniyin Selvan" books={ponniyinSelvanBookData} />
-        <BookSection title="Sivagamiyin Sabadham" books={sivagamiyinSabadhamBookData} />
-        <BookSection title="Crime Fiction" books={crimeFictionBookData} />
-        <BookSection title="Non-Fiction" books={nonFictionBookData} /> */}
       </main>
     </div>
   );

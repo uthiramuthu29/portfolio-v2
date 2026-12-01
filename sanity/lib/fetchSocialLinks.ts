@@ -5,7 +5,7 @@ import { SOCIAL_LINKS_QUERY } from "./queries";
 export type SocialLink = {
   _key: string;
   platform: "linkedin" | "instagram" | "github" | "email" | "whatsapp" | "resume";
-  url: string;
+  url?: string;
   fileUrl?: string;
 };
 
