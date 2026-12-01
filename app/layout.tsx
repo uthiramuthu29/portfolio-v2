@@ -4,6 +4,7 @@ import ThemeProvider from "@/context/ThemeProvider";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Inter } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next"
 
 const inter = Inter({
   subsets: ["latin"],
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <div className="flex-1">{children}</div>
             <Footer />
           </main>
+          <Analytics />
         </ThemeProvider>
       </body>
     </html>
