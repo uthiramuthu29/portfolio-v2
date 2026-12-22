@@ -36,7 +36,7 @@ const images = {
   signatureLight: "/LightModeImages/SignatureLight.png",
   signatureDark: "/DarkModeImages/SignatureDark.png",
   memoji: "/memoji.png",
-  send: "/send.svg",
+  send: "/Send.svg",
 };
 
 export function Content({ title, children }: ContentProps) {
